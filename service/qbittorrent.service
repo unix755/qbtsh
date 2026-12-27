@@ -1,6 +1,7 @@
 [Unit]
-Description=qBittorrent Daemon Service
-After=network.target remote-fs.target nss-lookup.target
+Description=qBittorrent-nox service
+Wants=network-online.target
+After=network-online.target nss-lookup.target
 
 [Service]
 Type=exec
